@@ -36,7 +36,7 @@ Format for each: the question · why it matters · what it looks like when you d
 
 ### 5. Evals
 **Question.** For every kind of work you repeat, is there a fixed list of yes/no questions the output answers before it ships?
-**Why.** Quality stops depending on the mood of the day. It is the factory gauge: the part does not leave without passing it.
+**Why.** Quality stops depending on the mood of the day. Think of a gauge on a factory line: nothing ships without fitting it.
 **Without code.** A file per family of work (public text, outreach message, client deliverable), 6 to 12 questions each. Written before the work, not after. Rule of thumb: done three times, write the eval.
 **Fix.** Start with the two families you produce every week. Template in `templates/EVAL.md`.
 

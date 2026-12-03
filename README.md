@@ -1,13 +1,15 @@
 # Context Housekeeping
 
-**Is this for you?** If you already use an AI assistant for your work, and you keep files and folders it reads before answering (your rules, your prompts, your notes, your "about me", your project state), then you have what this repository calls *context*, and this repository is for you.
+Your AI assistant gets worse as your notes folder grows. Nobody told you that, and nobody reviews the folder.
+
+**Is this for you?** If you already use an AI assistant for your work, and you keep files and folders it reads before answering (your rules, your prompts, your notes, your "about me", your project state), then you have what this repository calls *context* (the field calls the practice of managing it *context engineering*), and this repository is for you.
 
 **Not sure what "context" means?** It is everything the assistant reads before it replies: your instructions, the files you connected, the history of the chat. The more of it, and the messier, the worse the answers. A plain-language explanation, no technical background needed: [Harvard Advanced Learning Academy: what is a context window](https://hsph.harvard.edu/advanced-learning-academy/news/context-window/). Read it, then come back.
 
 **The problem.** That folder of `.md` files keeps growing: rules, prompts, notes, drafts, old plans. Nobody reviews it. The assistant reads all of it, gets confused, and you no longer know what is current and what is stale.
 
 **What you will find here.** A monthly cleaning routine for that folder, in three parts:
-- a **checklist of 15 practices** that software engineering settled long ago, rewritten for people who do not code;
+- a **checklist of 15 practices** borrowed from software engineering, rewritten for people who do not code;
 - a **skill** your assistant runs to inspect the folder and list what needs attention;
 - **templates** so each round leaves a record and each fix has a shape.
 
@@ -102,6 +104,10 @@ Windows needs Python installed first (python.org, 2 minutes). If this step is no
 **Why 15 practices and not 5?** Because the first 3 are enough to start, and the other 12 are what you will need once the system is alive. The checklist tells you which level you are at; you do not have to do everything.
 
 **Where does this come from?** From software engineering practice (version control, code review, tests, decision records) and from the people who studied how AI assistants degrade when their instruction files bloat. References at the end of `CHECKLIST.md`.
+
+## Who made this
+
+I am Romulo Delgado, a marketer, not a programmer. I built this for my own folder after three months of AI threads that did not talk to each other, and ran it on that folder before publishing it (the example report is that run). More at [romulodelgado.com](https://www.romulodelgado.com) · [GitHub profile](https://github.com/romulodelgado).
 
 ## License
 

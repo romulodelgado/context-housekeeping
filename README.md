@@ -1,10 +1,17 @@
 # Context Housekeeping
 
-You use AI to work, and you have a folder of `.md` files that keeps growing: rules, prompts, notes, drafts, old plans. Nobody reviews it. The AI reads all of it, gets confused, and you no longer know what is current and what is stale.
+**Is this for you?** If you already use an AI assistant for your work, and you keep files and folders it reads before answering (your rules, your prompts, your notes, your "about me", your project state), then you have what this repository calls *context*, and this repository is for you.
 
-This is a monthly cleaning routine for that folder. It has three parts: a **checklist of 15 practices** that software engineering settled long ago, adapted for people who do not code; a **skill** your AI assistant runs to inspect your folder and list what needs attention; and a **report template** so each round leaves a record. Nothing is moved or deleted without your approval.
+**Not sure what "context" means?** It is everything the assistant reads before it replies: your instructions, the files you connected, the history of the chat. The more of it, and the messier, the worse the answers. A plain-language explanation, no technical background needed: [Harvard Advanced Learning Academy: what is a context window](https://hsph.harvard.edu/advanced-learning-academy/news/context-window/). Read it, then come back.
 
-Built for non-programmers. If you can open a folder and paste a prompt, you can run it.
+**The problem.** That folder of `.md` files keeps growing: rules, prompts, notes, drafts, old plans. Nobody reviews it. The assistant reads all of it, gets confused, and you no longer know what is current and what is stale.
+
+**What you will find here.** A monthly cleaning routine for that folder, in three parts:
+- a **checklist of 15 practices** that software engineering settled long ago, rewritten for people who do not code;
+- a **skill** your assistant runs to inspect the folder and list what needs attention;
+- **templates** so each round leaves a record and each fix has a shape.
+
+Nothing is moved or deleted without your approval. If you can open a folder and paste a prompt, you can run it.
 
 ---
 

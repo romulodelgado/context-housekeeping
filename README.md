@@ -1,5 +1,7 @@
 # Context Housekeeping
 
+![The 5S cycle around a folder: Sort, Set in order, Shine, Standardize, Sustain](assets/cover.png)
+
 Your AI assistant gets worse as your notes folder grows. Nobody told you that, and nobody reviews the folder.
 
 **Is this for you?** If you already use an AI assistant for your work, and you keep files and folders it reads before answering (your rules, your prompts, your notes, your "about me", your project state), then you have what this repository calls *context* (the field calls the practice of managing it *context engineering*), and this repository is for you.
@@ -53,6 +55,8 @@ Approve the backlog, or edit it. Then fix the items yourself, or ask the assista
 Run it again on the first of each month, or whenever the folder feels heavy.
 
 ## The 15 practices
+
+They follow a cycle that factories have used since the 1960s, Toyota's **5S**, the most widely taught housekeeping method there is: **Sort** (what stays, what leaves) · **Set in order** (a place for everything) · **Shine** (inspect while you clean) · **Standardize** (write the rule down) · **Sustain** (every month, in git). Practices 1 to 3 are Set in order; the seven hygiene checks are Shine; evals, conventions and decision records are Standardize; the monthly audit and version control are Sustain; archiving dead files is Sort. The cover image is that cycle.
 
 Three levels. Level 1 before 2, 2 before 3. Full text, with "why it matters" and "what it looks like without code", in [`CHECKLIST.md`](CHECKLIST.md).
 

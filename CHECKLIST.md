@@ -1,5 +1,7 @@
 # The 15 practices
 
+The practices map onto Toyota's 5S housekeeping cycle, which is where the word "housekeeping" comes from in this repository: **Sort** (archive what is dead: empty, obsolete, untouched files) · **Set in order** (practices 1–3) · **Shine** (the seven hygiene checks, part of practice 9) · **Standardize** (practices 5, 12, 13, 14) · **Sustain** (practices 1, 4, 10, 15 and the monthly audit itself). Robert C. Martin opens *Clean Code* with the same five words.
+
 Each practice is a question. The audit answers **yes / partial / no** and names the file that proves it. Anything that is not "yes" goes to the backlog. Level 1 before 2, 2 before 3.
 
 Format for each: the question · why it matters · what it looks like when you do not write code · the usual way to fix it.

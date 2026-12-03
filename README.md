@@ -107,7 +107,7 @@ Windows needs Python installed first (python.org, 2 minutes). If this step is no
 
 ## Who made this
 
-I am Romulo Delgado, a marketer, not a programmer. I built this for my own folder after three months of AI threads that did not talk to each other, and ran it on that folder before publishing it (the example report is that run). More at [romulodelgado.com](https://www.romulodelgado.com) · [GitHub profile](https://github.com/romulodelgado).
+I am Romulo Delgado, a marketer, not a programmer. I built this for my own folder after three months of AI threads that did not talk to each other, and ran it on that folder before publishing it (the example report is that run). More at [romulodelgado.com.br](https://www.romulodelgado.com.br) · [GitHub profile](https://github.com/romulodelgado).
 
 ## License
 
